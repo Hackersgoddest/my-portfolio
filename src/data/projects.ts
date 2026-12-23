@@ -29,10 +29,13 @@ const projects: Project[] = [
     category: "Personal Project",
     description: `<p>Tapstall is an online stall and order book for Ghanaian sellers who sell on WhatsApp Status, in groups, and on Instagram and TikTok: one store link for everything they sell, and one place to see who has paid and who still owes.</p><ul><li>Buyers see photos, prices, and sizes on the seller's store link, then order straight to the seller's WhatsApp, quoting the product's code</li><li>An order book for orders from any channel, with full payment, deposits, part payments, and pay-on-delivery in one ledger</li><li>Delivery details for riders, pickup, and bus parcels stay with the order, and WhatsApp receipts and payment reminders go out in one tap</li><li>Built for cheap Android phones and expensive data: an installable web app, photos shrunk on the phone before upload, and storefronts that ship no client JavaScript</li></ul>`,
     images: [
-      "/projects/tapstall/home.webp",
+      "/projects/tapstall/store.webp",
+      "/projects/tapstall/store-phone.webp",
+      "/projects/tapstall/product.webp",
       "/projects/tapstall/orders.webp",
       "/projects/tapstall/order.webp",
       "/projects/tapstall/customers.webp",
+      "/projects/tapstall/growth.webp",
     ],
     tools: [
       "Go",
