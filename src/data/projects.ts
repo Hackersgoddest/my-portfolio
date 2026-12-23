@@ -79,10 +79,14 @@ const projects: Project[] = [
     category: "Personal Project",
     description: `<p>Memora is a contribution and event management platform trusted by communities across Ghana — used for funerals, memorials, church events, and community fundraising, with real-time Mobile Money tracking and instant verified receipts.</p><ul><li>Guests contribute via Mobile Money by scanning a QR code or event link — no app download required</li><li>Every contribution generates an automated, verifiable receipt with an instant SMS confirmation</li><li>Organizers track totals in real time and export audit-ready PDF reports</li></ul>`,
     images: [
-      "https://res.cloudinary.com/dfm07q3n0/image/upload/v1774948354/Screenshot_2026-03-31_at_9.11.47_AM_lu05oh.png",
-      "https://res.cloudinary.com/dfm07q3n0/image/upload/v1774948354/Screenshot_2026-03-31_at_9.11.21_AM_eoewkh.png",
-      "https://res.cloudinary.com/dfm07q3n0/image/upload/v1774948443/dashboard-light_kf2tzk.png",
-      "https://res.cloudinary.com/dfm07q3n0/image/upload/v1774948443/dashboard-dark_obxqrc.png",
+      "/projects/memora/dashboard.webp",
+      "/projects/memora/donor-page.webp",
+      "/projects/memora/donor-send.webp",
+      "/projects/memora/donor-confirm.webp",
+      "/projects/memora/proofs.webp",
+      "/projects/memora/event.webp",
+      "/projects/memora/contributions.webp",
+      "/projects/memora/dashboard-phone.webp",
     ],
     tools: [
       "TypeScript",
