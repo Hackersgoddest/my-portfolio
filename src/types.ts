@@ -14,6 +14,7 @@ export interface ProjectLink {
 
 export type ProjectCategory =
   | "Personal Project"
+  | "Co-founded Project"
   | "Team Project"
   | "Freelance Project"
   | "School Project"
