@@ -51,10 +51,12 @@ const projects: Project[] = [
     description: `<p>SchoolShield is a parental-control and device-management platform built for Ghana: parents see what their children do on their phones and decide what they can open, and schools and businesses manage whole fleets of tablets, phones, and laptops from the same dashboard.</p><ul><li>Block whole website categories (adult content, gambling, social, games) across every browser, and control apps one by one or with an allowlist</li><li>See each child's daily screen time, top apps, and websites visited, then lock or locate the phone remotely</li><li>Tamper-resistant on Android, iPhone/iPad, and Windows 10/11, with protection against uninstalling and factory resets</li><li>Kiosk mode, groups, and central billing for schools and businesses</li></ul>`,
     images: [
       "/projects/schoolshield/family-home.webp",
+      "/projects/schoolshield/requests.webp",
       "/projects/schoolshield/family-phone.webp",
-      "/projects/schoolshield/hero.webp",
-      "/projects/schoolshield/filtering.webp",
-      "/projects/schoolshield/devices.webp",
+      "/projects/schoolshield/places.webp",
+      "/projects/schoolshield/schedules.webp",
+      "/projects/schoolshield/school-dashboard.webp",
+      "/projects/schoolshield/focus.webp",
       "/projects/schoolshield/kiosk.webp",
     ],
     tools: [
