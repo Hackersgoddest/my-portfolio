@@ -76,7 +76,7 @@ const projects: Project[] = [
   },
   {
     title: "Memora",
-    category: "Personal Project",
+    category: "Co-founded Project",
     description: `<p>Memora is a contribution and event management platform trusted by communities across Ghana — used for funerals, memorials, church events, and community fundraising, with real-time Mobile Money tracking and instant verified receipts.</p><ul><li>Guests contribute via Mobile Money by scanning a QR code or event link — no app download required</li><li>Every contribution generates an automated, verifiable receipt with an instant SMS confirmation</li><li>Organizers track totals in real time and export audit-ready PDF reports</li></ul>`,
     images: [
       "/projects/memora/dashboard.webp",
